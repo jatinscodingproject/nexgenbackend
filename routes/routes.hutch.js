@@ -6,9 +6,9 @@ const {
     verifyOtp,
     status,
     unsubscribe,
-    redirectToReactYumzzy,
-    redirectToReactLearn,
-    redirectToReactRadio,
+    redirectToReactKids,
+    redirectToReactGameofyy,
+    redirectToReactFitofyy,
     getHutchToken
 } = require("../controllers/hutchControllers");
 
